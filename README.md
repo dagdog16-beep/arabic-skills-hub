@@ -19,6 +19,7 @@
 | قارئ الوثائق | [Arabic Document Reader](https://github.com/dagdog16-beep/arabic-doc-reader) | يقرأ أي وثيقة، يصلّح عربيتها المكسورة، ويشرحها بلغة بسيطة أو بالدارجة | `npx skills add dagdog16-beep/arabic-doc-reader` |
 | مِصْنَع الأفكار | [Idea Forge](https://github.com/dagdog16-beep/idea-forge) | من كلمة واحدة إلى أكثر من ألف فكرة، منقّاة ومرتبة حسب قوة الزاوية — بأربع لغات | `npx skills add dagdog16-beep/idea-forge` |
 | EveryMind | [EveryMind](https://github.com/dagdog16-beep/everymind) | أربع مهارات وصولية تجعل ردود الوكيل أوضح لذوي صعوبات القراءة والتعلم | `npx skills add dagdog16-beep/everymind` |
+| افهم أي إيميل | [Understand Any Email](https://github.com/dagdog16-beep/email-explainer) | يشرح أي إيميل بعربية بسيطة: الخلاصة، المطلوب منك، التواريخ والمبالغ بالضبط، الاستعجال الحقيقي، فحوص النصب، ومسودة رد لا تُرسل بلا إذنك | `npx skills add dagdog16-beep/email-explainer` |
 
 ## كيف تقترح مهارة؟ — Submit a Skill
 
