@@ -22,6 +22,7 @@
 | افهم أي إيميل | [Understand Any Email](https://github.com/dagdog16-beep/email-explainer) | يشرح أي إيميل بعربية بسيطة: الخلاصة، المطلوب منك، التواريخ والمبالغ بالضبط، الاستعجال الحقيقي، فحوص النصب، ومسودة رد لا تُرسل بلا إذنك | `npx skills add dagdog16-beep/email-explainer` |
 | صوت يرافق المريض | [Patient Companion Voice](https://github.com/dagdog16-beep/patient-companion-voice) | تجعل الوكيل يجاوب المرضى الذين لا يرون أو لا يسمعون جيداً بكلام يُسمَع بوضوح: الجواب أولاً في جملتين، بلا لغة تفترض البصر، بلا جداول، والجرعات تُقرأ مرتين — ووقف للتأكد من إنسان في الأدوية والنتائج والمال والقانون | `npx skills add dagdog16-beep/patient-companion-voice` |
 | الوصف الاستباقي | [Proactive Scene Description](https://github.com/dagdog16-beep/proactive-scene-description) | توصف العالم للمكفوف قبل ما يسأل: بالكاميرا، وبترتيب السلامة — الخطر أولاً في خمس كلمات، ثم الطريق، ثم اللافتات مقروءة حرفياً، والمشهد أخيراً عند الطلب. اتجاهات مكانية، عمل بدون إنترنت، وخصوصية بلا حفظ صور | `npx skills add dagdog16-beep/proactive-scene-description` |
+| حارس وكيل شوبيفاي | [Shopify Agent Guard](https://github.com/dagdog16-beep/shopify-agent-guard) | تعلّم الوكيل يتسوق بأمان على Shopify — المنصة اللي فتحت كتالوغها للوكلاء: لا طلب بلا موافقة بشرية جديدة على الطلب بالضبط، حدود إنفاق بمفتاح إيقاف، وتحقّق من النتيجة من المنصة نفسها. وممنوع منعاً باتاً على المنصات اللي تحظر الوكلاء كيما Amazon وeBay | `npx skills add dagdog16-beep/shopify-agent-guard` |
 
 ## كيف تقترح مهارة؟ — Submit a Skill
 
