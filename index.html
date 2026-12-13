@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title><span data-en="Arabic Skills Hub">مجمع المهارات العربية</span> — Arabic Skills Hub</title>
-<meta name="description" content="<span data-en="The first Arabic directory of AI agent skills — every skill free and open source, with a GitHub link and a ready install command.">أول دليل عربي لمهارات وكلاء الذكاء الاصطناعي — كل مهارة مجانية ومفتوحة، برابط GitHub وأمر تثبيت جاهز.</span>">
+<title>مجمع المهارات العربية — Arabic Skills Hub</title>
+<meta name="description" content="أول دليل عربي لمهارات وكلاء الذكاء الاصطناعي — كل مهارة مجانية ومفتوحة، برابط GitHub وأمر تثبيت جاهز.">
+<script>(function(){try{var u=new URLSearchParams(location.search).get('lang');var v=u||localStorage.getItem('hub-lang');if(v==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr';}}catch(e){}})();</script>
 <style>
   :root{
     --bg:#0b1220;
@@ -80,8 +81,11 @@
     background:#081020;border:1px solid var(--card-border);
     border-radius:8px;padding:10px 12px;
     font-family:Consolas,"Courier New",monospace;font-size:.82rem;
-    color:var(--cyan);overflow-x:auto;white-space:nowrap;
+    color:var(--cyan);display:flex;align-items:center;gap:10px;
   }
+  .cmd-text{overflow-x:auto;white-space:nowrap;flex:1;min-width:0}
+  .copy-btn{flex:none;background:var(--card);border:1px solid var(--card-border);color:var(--amber);font:inherit;font-size:.78rem;font-weight:700;border-radius:6px;padding:3px 10px;cursor:pointer}
+  .copy-btn:hover{border-color:var(--cyan)}
   .card a.repo{
     align-self:flex-start;
     color:var(--amber);text-decoration:none;font-weight:700;font-size:.95rem;
@@ -102,17 +106,18 @@
   }
   footer a{color:var(--amber);text-decoration:none;font-weight:700}
   footer a:hover{text-decoration:underline}
-  .langbar{position:fixed;top:14px;inset-inline-end:14px;z-index:10;display:flex;gap:4px;background:var(--card);border:1px solid var(--card-border);border-radius:999px;padding:4px}
+  .langbar{position:fixed;top:14px;inset-inline-end:14px;z-index:10;display:flex;gap:4px;background:rgba(17,28,51,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 18px rgba(0,0,0,.35);border:1px solid var(--card-border);border-radius:999px;padding:4px}
   .langbar button{background:transparent;border:0;color:var(--muted);font:inherit;font-weight:700;padding:6px 14px;border-radius:999px;cursor:pointer}
   .langbar button.active{background:linear-gradient(90deg,var(--cyan),var(--amber));color:#0b1220}
   html[dir=ltr] .card a.repo{align-self:flex-start}
   html[dir=ltr] body{line-height:1.7}
   #verified-skills table{width:100%;border-collapse:collapse;margin:16px 0}
+  .table-wrap{overflow-x:auto}
   #verified-skills th,#verified-skills td{border:1px solid var(--card-border);padding:10px;text-align:start}
   #verified-skills th{background:var(--card)}
   @media (max-width:600px){
     h1{font-size:2rem}
-    header{padding:44px 16px 30px}
+    header{padding:72px 16px 30px}
     .grid{grid-template-columns:1fr}
   }
 </style>
@@ -122,9 +127,9 @@
 
 <header>
   <div class="logo">&lt;/&gt;</div>
-  <h1>مجمع المهارات العربية</h1>
+  <h1 data-en="Arabic Skills Hub">مجمع المهارات العربية</h1>
   <div class="en-title" data-hide-en="1">Arabic Skills Hub</div>
-  <p class="tagline">أول دليل عربي لمهارات وكلاء الذكاء الاصطناعي — كل مهارة مجانية ومفتوحة، برابط GitHub وأمر تثبيت جاهز.</p>
+  <p class="tagline" data-en="The first Arabic directory of AI agent skills — every skill free and open source, with a GitHub link and a ready install command.">أول دليل عربي لمهارات وكلاء الذكاء الاصطناعي — كل مهارة مجانية ومفتوحة، برابط GitHub وأمر تثبيت جاهز.</p>
   <p class="tagline-en" data-hide-en="1">The first Arabic directory of AI agent skills — every skill free and open source, with a GitHub link and a ready install command.</p>
 </header>
 
@@ -212,7 +217,7 @@
       <article class="card">
         <h3><span data-en="Proactive Scene Description">الوصف الاستباقي</span></h3>
         <div class="en" data-hide-en="1">Proactive Scene Description</div>
-        <p><span data-en="Describes the world to a blind person before they ask: by camera, in safety order — danger first in five words, then the path, then signs read literally, and the scene last on request. Spatial directions, offline work, and privacy with no saved images.">توصف العالم للمكفوف قبل ما يسأل: بالكاميرا وبترتيب السلامة — الخطر أولاً في خمس كلمات، ثم الطريق، ثم اللافتات مقروءة حرفياً، والمشهد أخيراً عند الطلب. اتجاهات مكانية، عمل بدون إنترنت، وخصوصية بلا حفظ صور.</span></p>
+        <p><span data-en="Describes the world to a blind person before they ask: by camera, in safety order — danger first in five words, then the path, then signs read literally, and the scene last on request. Spatial directions, offline work, and privacy with no saved images.">تصف العالم للمكفوف قبل أن يسأل: بالكاميرا وبترتيب السلامة — الخطر أولاً في خمس كلمات، ثم الطريق، ثم اللافتات مقروءة حرفياً، والمشهد أخيراً عند الطلب. اتجاهات مكانية، عمل بدون إنترنت، وخصوصية بلا حفظ صور.</span></p>
         <div class="cmd">npx skills add dagdog16-beep/proactive-scene-description</div>
         <a class="repo" href="https://github.com/dagdog16-beep/proactive-scene-description"><span data-en="Repository on GitHub →">المستودع على GitHub ←</span></a>
       </article>
@@ -220,14 +225,13 @@
       <article class="card">
         <h3><span data-en="Shopify Agent Guard">حارس وكيل شوبيفاي</span></h3>
         <div class="en" data-hide-en="1">Shopify Agent Guard</div>
-        <p><span data-en="Teaches the agent to shop safely on Shopify — the platform that opened its catalog to agents: no order without fresh human approval of that exact order, spending limits with a kill switch, and verification from the platform itself. Strictly forbidden on platforms that ban agents, such as Amazon and eBay.">تعلّم الوكيل يتسوق بأمان على Shopify — المنصة اللي فتحت كتالوغها للوكلاء: لا طلب بلا موافقة بشرية جديدة على الطلب بالضبط، حدود إنفاق بمفتاح إيقاف، وتحقّق من النتيجة من المنصة نفسها. وممنوع منعاً باتاً على المنصات اللي تحظر الوكلاء كيما Amazon وeBay.</span></p>
+        <p><span data-en="Teaches the agent to shop safely on Shopify — the platform that opened its catalog to agents: no order without fresh human approval of that exact order, spending limits with a kill switch, and verification from the platform itself. Strictly forbidden on platforms that ban agents, such as Amazon and eBay.">تعلّم الوكيل يتسوق بأمان على Shopify — المنصة التي فتحت كتالوغها للوكلاء: لا طلب بلا موافقة بشرية جديدة على الطلب بالضبط، حدود إنفاق بمفتاح إيقاف، وتحقّق من النتيجة من المنصة نفسها. وممنوع منعاً باتاً على المنصات التي تحظر الوكلاء مثل Amazon وeBay.</span></p>
         <div class="cmd">npx skills add dagdog16-beep/shopify-agent-guard</div>
         <a class="repo" href="https://github.com/dagdog16-beep/shopify-agent-guard"><span data-en="Repository on GitHub →">المستودع على GitHub ←</span></a>
       </article>
 
       <article class="card">
         <h3>EveryMind</h3>
-        <div class="en" data-hide-en="1">EveryMind</div>
         <p><span data-en="Four accessibility skills that make agent replies clearer for people with reading and learning difficulties.">أربع مهارات وصولية تجعل ردود الوكيل أوضح لذوي صعوبات القراءة والتعلم.</span></p>
         <div class="cmd">npx skills add dagdog16-beep/everymind</div>
         <a class="repo" href="https://github.com/dagdog16-beep/everymind"><span data-en="Repository on GitHub →">المستودع على GitHub ←</span></a>
@@ -249,27 +253,30 @@
     <h2><span data-en="Community skills — &lt;span class=&quot;accent&quot;&gt;coming soon&lt;/span&gt;">مهارات من المجتمع — <span class="accent">قريباً</span></span></h2>
     <div class="sec-en" data-hide-en="1">COMMUNITY SKILLS — COMING SOON</div>
     <div class="box">
-      <p><span data-en="The hub is open to every Arabic skill maker. If you built a skill that serves Arabic users — in any dialect or field — propose it here by opening an &lt;a href=&quot;https://github.com/dagdog16-beep/arabic-skills-hub/issues&quot;&gt;Issue in the hub repository on GitHub&lt;/a&gt; with your repository link and a short explanation of what the skill does.">المجمع مفتوح لكل صانع مهارات عربي. إذا بنيت مهارة تخدم المستخدمين العرب — بأي لهجة أو مجال — تقدر تقترح إضافتها هنا بفتح <a href="https://github.com/dagdog16-beep/arabic-skills-hub/issues">Issue في مستودع المجمع على GitHub</a> مع رابط مستودعك وشرح قصير لما تفعله <span data-en="Skill">المهارة</span>.</span></p>
+      <p><span data-en="The hub is open to every Arabic skill maker. If you built a skill that serves Arabic users — in any dialect or field — propose it here by opening an &lt;a href=&quot;https://github.com/dagdog16-beep/arabic-skills-hub/issues&quot;&gt;Issue in the hub repository on GitHub&lt;/a&gt; with your repository link and a short explanation of what the skill does.">المجمع مفتوح لكل صانع مهارات عربي. إذا بنيت مهارة تخدم المستخدمين العرب — بأي لهجة أو مجال — تقدر تقترح إضافتها هنا بفتح <a href="https://github.com/dagdog16-beep/arabic-skills-hub/issues">Issue في مستودع المجمع على GitHub</a> مع رابط مستودعك وشرح قصير لما تفعله المهارة.</span></p>
       <p style="margin-top:10px"><span data-en="Only two conditions: the skill must be &lt;strong&gt;free&lt;/strong&gt; and &lt;strong&gt;open source&lt;/strong&gt;. No ads, no paid skills.">شرطان فقط: أن تكون المهارة <strong>مجانية</strong> و<strong>مفتوحة المصدر</strong>. لا إعلانات، لا مهارات مدفوعة.</span></p>
-      <p style="margin-top:10px;color:var(--muted)">Community submissions open soon: if you built a free, open-source skill that serves Arabic users, propose it by opening an Issue in the hub repository.</p>
+      <p style="margin-top:10px;color:var(--muted)" data-hide-en="1">Community submissions open soon: if you built a free, open-source skill that serves Arabic users, propose it by opening an Issue in the hub repository.</p>
     </div>
   </section>
 
 <section id="verified-skills">
-  <h2><span data-en="✓ Verified Skills — tested, with numbers">✓ مهارات موثّقة بالاختبار — Verified Skills</span></h2>
+  <h2><span data-en="✓ &lt;span class=&quot;accent&quot;&gt;Verified Skills&lt;/span&gt; — tested, with numbers">✓ <span class="accent">مهارات موثّقة بالاختبار</span></span></h2>
+  <div class="sec-en" data-hide-en="1">VERIFIED SKILLS — TESTED, WITH NUMBERS</div>
+  <div class="box">
   <p><span data-en="32 deterministic local test cases (no network, no model): each skill&#x27;s rules are measurable, and the text fixer is actually executed on broken text. Results measured 2026-12-13.">32 حالة اختبار محلية حتمية (بلا شبكة، بلا نموذج): قواعد كل مهارة قابلة للقياس،
      ومصلح النص يُنفَّذ فعلياً على نصوص مكسورة. النتائج مقاسة 2026-12-13.</span></p>
-  <table>
-    <tr><th>المهارة</th><th><span data-en="Following the skill">باتباع المهارة</span></th><th><span data-en="Baseline (common failures)">الأساس (أخطاء شائعة)</span></th></tr>
+  <div class="table-wrap"><table>
+    <tr><th data-en="Skill">المهارة</th><th><span data-en="Following the skill">باتباع المهارة</span></th><th><span data-en="Baseline (common failures)">الأساس (أخطاء شائعة)</span></th></tr>
     <tr><td>Arabic Guard</td><td>8/8</td><td>0/8</td></tr>
     <tr><td>Dialect Bridge</td><td>8/8</td><td>0/8</td></tr>
     <tr><td>EveryMind — Plain Language</td><td>8/8</td><td>0/8</td></tr>
     <tr><td><span data-en="Arabic Text Fixer (real execution)">Arabic Text Fixer (تنفيذ حقيقي)</span></td><td>8/8</td><td>—</td></tr>
-  </table>
+  </table></div>
   <p><small><span data-en="Honestly: the first three compare outputs that follow each skill&#x27;s rules with common-failure outputs — proving the rules are checkable. Next step: the same cases on a real model with and without the skill. Testing caught a real gap in the text fixer (short reversed lines) and it was fixed — that is what testing is for.">بصدق: الحالات الثلاث الأولى تقارن مخرجات ملتزمة بقواعد المهارة بمخرجات
   الأخطاء الشائعة — تثبت أن القواعد قابلة للفحص. الخطوة التالية: نفس الحالات على
   نموذج حقيقي مع/بدون المهارة. الاختبار كشف ثغرة حقيقية في مصلح النص (سطور قصيرة
   معكوسة) وتم إصلاحها — هكذا يخدم الاختبار.</span></small></p>
+  </div>
 </section>
 
 </main>
@@ -283,21 +290,38 @@
 (function(){
   var els=document.querySelectorAll('[data-en]');
   els.forEach(function(e){e.dataset.ar=e.innerHTML;});
-  function setLang(l){
+  // copy buttons on install commands
+  document.querySelectorAll('.cmd').forEach(function(c){
+    var t=document.createElement('span');t.className='cmd-text';t.textContent=c.textContent.trim();
+    var b=document.createElement('button');b.type='button';b.className='copy-btn';b.textContent='نسخ';
+    b.onclick=function(){
+      var txt=t.textContent;
+      function done(){b.textContent=document.documentElement.lang==='en'?'Copied ✓':'تم النسخ ✓';setTimeout(function(){b.textContent=document.documentElement.lang==='en'?'Copy':'نسخ';},1500);}
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(function(){fallback();});}
+      else fallback();
+      function fallback(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();}
+    };
+    c.textContent='';c.appendChild(t);c.appendChild(b);
+  });
+  function setLang(l,updateUrl){
     var en=l==='en';
     document.documentElement.lang=en?'en':'ar';
     document.documentElement.dir=en?'ltr':'rtl';
     document.title=en?'Arabic Skills Hub — مجمع المهارات العربية':'مجمع المهارات العربية — Arabic Skills Hub';
     els.forEach(function(e){e.innerHTML=en?e.dataset.en:e.dataset.ar;});
     document.querySelectorAll('[data-hide-en]').forEach(function(e){e.style.display=en?'none':'';});
+    document.querySelectorAll('.copy-btn').forEach(function(b){b.textContent=en?'Copy':'نسخ';});
     document.getElementById('btn-ar').classList.toggle('active',!en);
     document.getElementById('btn-en').classList.toggle('active',en);
     try{localStorage.setItem('hub-lang',l);}catch(e){}
+    if(updateUrl){try{var u=new URL(location.href);u.searchParams.set('lang',l);history.replaceState(null,'',u);}catch(e){}}
   }
-  document.getElementById('btn-ar').onclick=function(){setLang('ar');};
-  document.getElementById('btn-en').onclick=function(){setLang('en');};
+  document.getElementById('btn-ar').onclick=function(){setLang('ar',true);};
+  document.getElementById('btn-en').onclick=function(){setLang('en',true);};
+  var urlLang=null; try{urlLang=new URLSearchParams(location.search).get('lang');}catch(e){}
   var saved=null; try{saved=localStorage.getItem('hub-lang');}catch(e){}
-  if(saved==='en'||/[?&]lang=en/.test(location.search)) setLang('en');
+  var initLang=(urlLang==='ar'||urlLang==='en')?urlLang:(saved==='en'?'en':'ar');
+  if(initLang==='en') setLang('en',false);
 })();
 </script>
 </body>
