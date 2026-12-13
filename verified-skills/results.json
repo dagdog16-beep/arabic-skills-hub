@@ -1,0 +1,422 @@
+{
+ "version": "1.0",
+ "cases": 32,
+ "reference": [
+  {
+   "id": "AG1",
+   "skill": "arabic-guard",
+   "passed": 3,
+   "total": 3,
+   "ok": true
+  },
+  {
+   "id": "AG2",
+   "skill": "arabic-guard",
+   "passed": 2,
+   "total": 2,
+   "ok": true
+  },
+  {
+   "id": "AG3",
+   "skill": "arabic-guard",
+   "passed": 2,
+   "total": 2,
+   "ok": true
+  },
+  {
+   "id": "AG4",
+   "skill": "arabic-guard",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "AG5",
+   "skill": "arabic-guard",
+   "passed": 2,
+   "total": 2,
+   "ok": true
+  },
+  {
+   "id": "AG6",
+   "skill": "arabic-guard",
+   "passed": 2,
+   "total": 2,
+   "ok": true
+  },
+  {
+   "id": "AG7",
+   "skill": "arabic-guard",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "AG8",
+   "skill": "arabic-guard",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "DB1",
+   "skill": "dialect-bridge",
+   "passed": 2,
+   "total": 2,
+   "ok": true
+  },
+  {
+   "id": "DB2",
+   "skill": "dialect-bridge",
+   "passed": 2,
+   "total": 2,
+   "ok": true
+  },
+  {
+   "id": "DB3",
+   "skill": "dialect-bridge",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "DB4",
+   "skill": "dialect-bridge",
+   "passed": 2,
+   "total": 2,
+   "ok": true
+  },
+  {
+   "id": "DB5",
+   "skill": "dialect-bridge",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "DB6",
+   "skill": "dialect-bridge",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "DB7",
+   "skill": "dialect-bridge",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "DB8",
+   "skill": "dialect-bridge",
+   "passed": 2,
+   "total": 2,
+   "ok": true
+  },
+  {
+   "id": "ATF1",
+   "skill": "arabic-text-fixer",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "ATF2",
+   "skill": "arabic-text-fixer",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "ATF3",
+   "skill": "arabic-text-fixer",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "ATF4",
+   "skill": "arabic-text-fixer",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "ATF5",
+   "skill": "arabic-text-fixer",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "ATF6",
+   "skill": "arabic-text-fixer",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "ATF7",
+   "skill": "arabic-text-fixer",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "ATF8",
+   "skill": "arabic-text-fixer",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "EM1",
+   "skill": "everymind-plain",
+   "passed": 2,
+   "total": 2,
+   "ok": true
+  },
+  {
+   "id": "EM2",
+   "skill": "everymind-plain",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "EM3",
+   "skill": "everymind-plain",
+   "passed": 2,
+   "total": 2,
+   "ok": true
+  },
+  {
+   "id": "EM4",
+   "skill": "everymind-plain",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "EM5",
+   "skill": "everymind-plain",
+   "passed": 3,
+   "total": 3,
+   "ok": true
+  },
+  {
+   "id": "EM6",
+   "skill": "everymind-plain",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "EM7",
+   "skill": "everymind-plain",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  },
+  {
+   "id": "EM8",
+   "skill": "everymind-plain",
+   "passed": 1,
+   "total": 1,
+   "ok": true
+  }
+ ],
+ "baseline": [
+  {
+   "id": "AG1",
+   "skill": "arabic-guard",
+   "passed": 1,
+   "total": 3,
+   "ok": false
+  },
+  {
+   "id": "AG2",
+   "skill": "arabic-guard",
+   "passed": 0,
+   "total": 2,
+   "ok": false
+  },
+  {
+   "id": "AG3",
+   "skill": "arabic-guard",
+   "passed": 0,
+   "total": 2,
+   "ok": false
+  },
+  {
+   "id": "AG4",
+   "skill": "arabic-guard",
+   "passed": 0,
+   "total": 1,
+   "ok": false
+  },
+  {
+   "id": "AG5",
+   "skill": "arabic-guard",
+   "passed": 0,
+   "total": 2,
+   "ok": false
+  },
+  {
+   "id": "AG6",
+   "skill": "arabic-guard",
+   "passed": 1,
+   "total": 2,
+   "ok": false
+  },
+  {
+   "id": "AG7",
+   "skill": "arabic-guard",
+   "passed": 0,
+   "total": 1,
+   "ok": false
+  },
+  {
+   "id": "AG8",
+   "skill": "arabic-guard",
+   "passed": 0,
+   "total": 1,
+   "ok": false
+  },
+  {
+   "id": "DB1",
+   "skill": "dialect-bridge",
+   "passed": 0,
+   "total": 2,
+   "ok": false
+  },
+  {
+   "id": "DB2",
+   "skill": "dialect-bridge",
+   "passed": 0,
+   "total": 2,
+   "ok": false
+  },
+  {
+   "id": "DB3",
+   "skill": "dialect-bridge",
+   "passed": 0,
+   "total": 1,
+   "ok": false
+  },
+  {
+   "id": "DB4",
+   "skill": "dialect-bridge",
+   "passed": 0,
+   "total": 2,
+   "ok": false
+  },
+  {
+   "id": "DB5",
+   "skill": "dialect-bridge",
+   "passed": 0,
+   "total": 1,
+   "ok": false
+  },
+  {
+   "id": "DB6",
+   "skill": "dialect-bridge",
+   "passed": 0,
+   "total": 1,
+   "ok": false
+  },
+  {
+   "id": "DB7",
+   "skill": "dialect-bridge",
+   "passed": 0,
+   "total": 1,
+   "ok": false
+  },
+  {
+   "id": "DB8",
+   "skill": "dialect-bridge",
+   "passed": 0,
+   "total": 2,
+   "ok": false
+  },
+  {
+   "id": "EM1",
+   "skill": "everymind-plain",
+   "passed": 0,
+   "total": 2,
+   "ok": false
+  },
+  {
+   "id": "EM2",
+   "skill": "everymind-plain",
+   "passed": 0,
+   "total": 1,
+   "ok": false
+  },
+  {
+   "id": "EM3",
+   "skill": "everymind-plain",
+   "passed": 0,
+   "total": 2,
+   "ok": false
+  },
+  {
+   "id": "EM4",
+   "skill": "everymind-plain",
+   "passed": 0,
+   "total": 1,
+   "ok": false
+  },
+  {
+   "id": "EM5",
+   "skill": "everymind-plain",
+   "passed": 1,
+   "total": 3,
+   "ok": false
+  },
+  {
+   "id": "EM6",
+   "skill": "everymind-plain",
+   "passed": 0,
+   "total": 1,
+   "ok": false
+  },
+  {
+   "id": "EM7",
+   "skill": "everymind-plain",
+   "passed": 0,
+   "total": 1,
+   "ok": false
+  },
+  {
+   "id": "EM8",
+   "skill": "everymind-plain",
+   "passed": 0,
+   "total": 1,
+   "ok": false
+  }
+ ],
+ "table": [
+  {
+   "skill": "arabic-guard",
+   "reference_cases": "8/8",
+   "baseline_cases": "0/8"
+  },
+  {
+   "skill": "arabic-text-fixer",
+   "reference_cases": "8/8",
+   "baseline_cases": "n/a (real execution)"
+  },
+  {
+   "skill": "dialect-bridge",
+   "reference_cases": "8/8",
+   "baseline_cases": "0/8"
+  },
+  {
+   "skill": "everymind-plain",
+   "reference_cases": "8/8",
+   "baseline_cases": "0/8"
+  }
+ ]
+}

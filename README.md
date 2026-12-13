@@ -6,6 +6,8 @@
 
 🌐 **الموقع:** https://dagdog16-beep.github.io/arabic-skills-hub/
 
+![Verified Skills](verified-skills/verified-badge.svg) **Verified Skills — 32/32** · [نتائج الاختبار](verified-skills/README.md)
+
 ---
 
 ## مهاراتنا — Our Skills

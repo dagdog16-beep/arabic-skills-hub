@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="28" role="img" aria-label="Verified Skills: 32/32 evals">
+<rect width="220" height="28" rx="6" fill="#0b1220"/>
+<rect x="1" y="1" width="218" height="26" rx="5" fill="none" stroke="#f5a623"/>
+<text x="14" y="19" font-family="Segoe UI,Arial" font-size="13" font-weight="700" fill="#19c2d8">✓ Verified Skills</text>
+<text x="140" y="19" font-family="Segoe UI,Arial" font-size="13" fill="#e8eef7">32/32 evals</text>
+</svg>
