@@ -27,6 +27,7 @@
 | حارس وكيل شوبيفاي | [Shopify Agent Guard](https://github.com/dagdog16-beep/shopify-agent-guard) | تعلّم الوكيل يتسوق بأمان على Shopify — المنصة اللي فتحت كتالوغها للوكلاء: لا طلب بلا موافقة بشرية جديدة على الطلب بالضبط، حدود إنفاق بمفتاح إيقاف، وتحقّق من النتيجة من المنصة نفسها. وممنوع منعاً باتاً على المنصات اللي تحظر الوكلاء كيما Amazon وeBay | `npx skills add dagdog16-beep/shopify-agent-guard` |
 | بطاقة منتج يختارها الوكيل | [Agent-Ready Listing](https://github.com/dagdog16-beep/agent-ready-listing) | تدقّق بطاقة منتج واحدة (Gumroad، Payhip، Etsy، Shopify، WooCommerce) بروبريك 100 نقطة مبني لوكلاء الشراء، ترتّب أخطر خمسة أخطاء، وتعيد كتابتها جاهزة للصق — بلا اختراع أي حقيقة، وكل ناقص يُعلَّم بفجوة صريحة. العربية أولاً | `npx skills add dagdog16-beep/agent-ready-listing` |
 | تدقيق الظهور | [Visibility Audit](https://github.com/dagdog16-beep/visibility-audit) | تدقّق سبب اختفاء متجرك أو منتجك من Google ومن أجوبة وكلاء الشراء، وتشرح الإصلاحات بلغة بسيطة مرتّبة بالأهمية — بالأدلة فقط، بلا أرقام مخترعة وبلا وعود بالترتيب. تعمل بـ4 لغات | `npx skills add dagdog16-beep/visibility-audit` |
+| عربي مقتصد | [Arabic Economical](https://github.com/dagdog16-beep/arabic-economical) | عربية قصيرة بنفس المعنى، بلا حشو ولا تشكيل، أرقام 0-9، النفي والأرقام والكود يبقاو حرفياً، والدارجة تبقى دارجة قصيرة، وعدّاد قبل/بعد صادق بلا نسبة مخترعة | `npx skills add dagdog16-beep/arabic-economical` |
 
 ## كيف تقترح مهارة؟ — Submit a Skill
 
